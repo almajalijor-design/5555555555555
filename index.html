@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>المطانيخ</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.9)),
+    url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+}
+
+.container {
+    margin-top: 80px;
+    animation: fadeIn 2s ease-in;
+}
+
+h1 {
+    font-size: 50px;
+    color: gold;
+    animation: glow 2s infinite alternate;
+}
+
+p {
+    font-size: 22px;
+    margin-top: 20px;
+}
+
+.images {
+    margin-top: 40px;
+}
+
+.images img {
+    width: 280px;
+    margin: 15px;
+    border-radius: 15px;
+    border: 3px solid gold;
+    transition: transform 0.3s;
+}
+
+.images img:hover {
+    transform: scale(1.1);
+}
+
+.footer {
+    margin-top: 50px;
+    font-size: 20px;
+    color: #ddd;
+}
+
+/* animations */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes glow {
+    from {text-shadow: 0 0 10px gold;}
+    to {text-shadow: 0 0 25px orange;}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🔥 ارحبوووو يا قروب المطانيخ 🔥</h1>
+
+<p>حي الله النشامى وربع الكرم والعز 👑</p>
+
+<div class="images">
+    <img src="https://images.unsplash.com/photo-1549887534-3dbd0f6e8a1e" alt="خيول">
+    <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba" alt="بيت شعر">
+    <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429" alt="صحراء">
+</div>
+
+<p>في ديار العز، بين الخيول وبيوت الشعر، تبقى الهيبة عنواننا ✨</p>
+
+<div class="footer">
+    إهداء من الشيخ حمزه المجالي
+</div>
+
+</div>
+
+<!-- صوت ترحيبي -->
+<audio autoplay loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+</body>
+</html>
